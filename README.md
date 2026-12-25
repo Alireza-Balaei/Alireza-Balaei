@@ -23,12 +23,6 @@ I am a computational biotechnology researcher working at the intersection of imm
 - **[PLIP-Studio](https://github.com/Alireza-Balaei/PLIP-Studio)** — protein–ligand interaction profiling in a friendly studio interface
 - **[pdf-image-converter](https://github.com/Alireza-Balaei/pdf-image-converter)** — fast, practical PDF and image conversion utilities
 
-### Coming Soon
-
-- **VaxiConstruct-Studio** — guided multi-epitope vaccine construct design *(in development)*
-- **DockScreen** — streamlined molecular docking and screening workflows *(in development)*
-- **EpiConserve-Studio** — epitope conservation analysis across variants *(in development)*
-
 ## Open to Paid Remote Projects
 
 I am available for paid remote collaborations and freelance projects (USD/EUR), including immunoinformatics analyses, vaccine-design studies, RNA-seq projects, and custom bioinformatics tools.
